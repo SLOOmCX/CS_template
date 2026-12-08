@@ -1046,8 +1046,8 @@ ${step("5","call__068", `<p class="tip"${dk("call__097")}>${D("call__097").body}
 ${step("6","call__069","", say("call__012") + say("call__006"))}
 ${step("7","call__070","", box("call__073"))}
 <div class="grid2 ce-gap">
-<div class="box"${dk("call__058")}><h3>불만 응대 4단계</h3><div class="ce-pre">${D("call__058").body}</div></div>
-<div class="box"><h3>경고 · 선종료 멘트</h3>${say("call__013")}${say("call__014","경고 후 계속될 때, 관리자 가이드 하에")}</div>
+<div class="box"${dk("call__058")}><h3>🧯 불만 응대 4단계</h3><div class="ce-pre">${D("call__058").body}</div></div>
+<div class="box"><h3>⚠️ 경고 · 선종료 멘트</h3>${say("call__013")}${say("call__014","경고 후 계속될 때, 관리자 가이드 하에")}</div>
 </div>
 <div class="box"${dk("call__098")}><h3>${D("call__098").name}</h3><dl class="q ce-q0">${String(D("call__098").body).split("\n").map(l => l.match(/^<b>(.+?)<\/b>\s*:?\s*(.*)$/)).filter(Boolean).map(mm => `<div><dt>${mm[1]}</dt><dd>${mm[2]}</dd></div>`).join("")}</dl></div>
 ${box("call__074","h3")}

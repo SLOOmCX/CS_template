@@ -623,6 +623,7 @@ body.olit-edit-mode .page [data-content-key]:hover:after{
 .call-edu .ce-mt{margin-top:calc(14px*var(--ce-k));}
 .call-edu .box{background:var(--ce-card);border:1px solid var(--ce-line);border-radius:calc(10px*var(--ce-k));padding:calc(16px*var(--ce-k)) calc(18px*var(--ce-k));}
 .call-edu .box+.box,.call-edu .grid2+.box{margin-top:calc(18px*var(--ce-k));}
+.call-edu .grid2>.box+.box{margin-top:0;} /* 2열 박스 쌍: 오른쪽 박스에 .box+.box 위 여백이 붙어 윗선이 어긋나던 문제 */
 .call-edu .ce-box-h{display:block;margin-bottom:calc(6px*var(--ce-k));}
 .call-edu .ce-hold{margin-top:calc(10px*var(--ce-k));}
 .call-edu .scroll{overflow-x:auto;}
@@ -639,7 +640,7 @@ body.olit-edit-mode .page [data-content-key]:hover:after{
 .call-edu .type{border:1px solid var(--ce-line);border-radius:calc(12px*var(--ce-k));padding:calc(18px*var(--ce-k)) calc(20px*var(--ce-k));}
 .call-edu .type h3 em{font-style:normal;color:var(--ce-blue);margin-right:calc(8px*var(--ce-k));}
 .call-edu .q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(14px*var(--ce-k)) calc(22px*var(--ce-k));margin:calc(10px*var(--ce-k)) 0 0;}
-.call-edu .q dt{font-size:calc(13px*var(--ce-k));color:var(--ce-mute);font-weight:700;margin-bottom:calc(2px*var(--ce-k));}
+.call-edu .q dt{font-size:13px;color:var(--ce-blue);font-weight:800;letter-spacing:-.01em;margin-bottom:calc(3px*var(--ce-k));}
 .call-edu .q dd{margin:0;font-size:12.5px;}
 .call-edu .q .full{grid-column:1/-1;}
 .call-edu .flow{display:flex;flex-wrap:wrap;gap:calc(6px*var(--ce-k));align-items:center;font-size:12px;margin:calc(8px*var(--ce-k)) 0 calc(16px*var(--ce-k));}
