@@ -14,7 +14,7 @@ const CONTENT = {
   "slm_simplemerge":SLM_MERGE_TEMPLATE,
   "slm_side":REF_SIDE, "simplicare_side":SIMPLICARE_SIDE, "alignlab_side":ALIGNLAB_SIDE, "bilba_side":BILBA_SIDE, "cellology_side":CELLOLOGY_SIDE, "cocodaum_side":COCODAUM_SIDE, "oclock_side":OCLOCK_SIDE, "drmans_side":DRMANS_SIDE, "yvening_side":YVENING_SIDE, "marnell_side":MARNELL_SIDE, "dramang_side":DRAMANG_SIDE,
   "cmn_all":COMMON_ALL, "hol_temp":HOL_OPS_TEMP, /* ▲ [임시] 연휴 안내 — 연휴 지나면 이 항목도 함께 삭제 */ "ib":COMMON_IB, "ob":COMMON_OB, "board":BOARD_ALL,
-  "call_all":CALL_ALL, "call_sloomcb":CALL_SLOOMCB
+  "call_edu":CALL_EDU, "call_all":CALL_ALL, "call_sloomcb":CALL_SLOOMCB
 };
 
 CONTENT["simplicare_refund"]=SIMPLICARE_REFUND; CONTENT["simplicare_exchange"]=SIMPLICARE_EXCHANGE;
@@ -74,6 +74,20 @@ const COMMON_TREE = {
 };
 
 const CALL_TREE = {
+  "🎓 유선 상담 교육":{__content:"call_edu", __sections:[
+    {group:true, label:"0. 시작 전에 꼭 알아둘 것", anchor:"ce_0"},
+    {group:true, label:"1. 기본 통화 프로세스 7단계", anchor:"ce_1"},
+    {sub:true, label:"① 인사", anchor:"ce_s1"},
+    {sub:true, label:"② 본인 확인", anchor:"ce_s2"},
+    {sub:true, label:"③ 문의 파악", anchor:"ce_s3"},
+    {sub:true, label:"④ 확인·보류", anchor:"ce_s4"},
+    {sub:true, label:"⑤ 안내", anchor:"ce_s5"},
+    {sub:true, label:"⑥ 마무리", anchor:"ce_s6"},
+    {sub:true, label:"⑦ 후처리", anchor:"ce_s7"},
+    {group:true, label:"2. 우리 유선 구조", anchor:"ce_2"},
+    {group:true, label:"3. IB 유형별 가이드", anchor:"ce_3"},
+    {group:true, label:"4. OB(콜백) 유형별 가이드", anchor:"ce_4"}
+  ]},
   "유선 표준 응대":{__content:"call_all", __sections:[
     {group:true, label:"📋 유선 상담 운영 기준", anchor:"c_ops"},
     {group:true, label:"🎓 기본 유선 응대 지침", anchor:"c_basic"},

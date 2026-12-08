@@ -583,6 +583,71 @@ body.olit-edit-mode .page [data-content-key]:hover:after{
 .editor-btn.primary{background:var(--trust-blue);border-color:var(--trust-blue);color:#fff;}
 .editor-btn.primary:disabled{opacity:.5;cursor:not-allowed;}
 .editor-btn:hover:not(:disabled){border-color:var(--skyblue);}
+/* 🎓 유선 상담 교육 전용 — 교육 자료 기준 HTML의 레이아웃·스타일을 .call-edu 범위로만 한정 (다른 페이지 영향 없음) */
+.call-edu{--ce-ink:#141a22;--ce-mute:#5b6573;--ce-line:#dde3ea;--ce-blue:#234A86;--ce-blueSoft:#eef3fb;--ce-pink:#c8174f;--ce-pinkSoft:#fdeef3;--ce-card:#f7f9fb;--ce-bg:#ffffff;container-type:inline-size;color:var(--ce-ink);font-size:16px;line-height:1.65;}
+.call-edu *{box-sizing:border-box;min-width:0;}
+.call-edu .band{padding-block:clamp(24px,4vw,44px);}
+.call-edu .band.top{padding-top:0;}
+.call-edu h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;color:var(--ce-ink);display:block;font-weight:800;}
+.call-edu h2{font-size:26px;line-height:1.25;letter-spacing:-.01em;margin:0 0 6px;color:var(--ce-ink);font-weight:800;}
+.call-edu h3{font-size:18px;margin:0 0 8px;color:var(--ce-ink);font-weight:700;}
+.call-edu p{margin:0 0 12px;}
+.call-edu a{color:var(--ce-blue);}
+.call-edu .lead{font-size:17px;color:var(--ce-mute);max-width:760px;white-space:pre-line;}
+.call-edu .top{border-bottom:1px solid var(--ce-line);}
+.call-edu .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;}
+.call-edu .route{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:30px;position:relative;}
+.call-edu .route::before{content:"";position:absolute;left:7%;right:7%;top:21px;height:6px;border-radius:3px;background:var(--ce-blue);}
+.call-edu .st{position:relative;text-align:center;padding:0 4px;text-decoration:none;color:var(--ce-ink);}
+.call-edu .st b{display:grid;place-items:center;width:48px;height:48px;margin:0 auto 10px;border-radius:50%;background:var(--ce-bg);border:6px solid var(--ce-blue);font-size:17px;position:relative;}
+.call-edu .st span{display:block;font-weight:700;font-size:15px;}
+.call-edu .st small{display:block;color:var(--ce-mute);font-size:13px;line-height:1.4;margin-top:2px;}
+.call-edu .st:hover b{background:var(--ce-blue);color:var(--ce-bg);}
+.call-edu .sec{border-bottom:1px solid var(--ce-line);scroll-margin-top:70px;}
+.call-edu .sec-h{margin-bottom:22px;}
+.call-edu .sec-h p{color:var(--ce-mute);margin:0;}
+.call-edu .step{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--ce-line);scroll-margin-top:70px;}
+.call-edu .step .n{font-size:28px;font-weight:700;color:var(--ce-blue);line-height:1;}
+.call-edu .ce-pre{white-space:pre-line;}
+.call-edu .ce-strong{margin-top:12px;}
+.call-edu .say{position:relative;background:var(--ce-blueSoft);border-left:4px solid var(--ce-blue);padding:10px 14px;border-radius:0 8px 8px 0;white-space:pre-line;font-size:15px;}
+.call-edu .say+.say,.call-edu .say+.box{margin-top:8px;}
+.call-edu .ce-say{padding-right:40px;}
+.call-edu .ce-copy{position:absolute;top:6px;right:6px;border:0;background:transparent;cursor:pointer;font-size:13px;opacity:.55;padding:2px 4px;}
+.call-edu .ce-copy:hover{opacity:1;}
+.call-edu .tip{font-size:14px;color:var(--ce-mute);margin-top:8px;}
+.call-edu .no{background:var(--ce-pinkSoft);border-left:4px solid var(--ce-pink);padding:12px 16px;border-radius:0 8px 8px 0;font-size:15px;}
+.call-edu .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0;}
+.call-edu .ce-gap{margin-top:28px;}
+.call-edu .ce-mt{margin-top:14px;}
+.call-edu .box{background:var(--ce-card);border:1px solid var(--ce-line);border-radius:10px;padding:16px 18px;}
+.call-edu .box+.box,.call-edu .grid2+.box{margin-top:18px;}
+.call-edu .ce-box-h{display:block;margin-bottom:6px;}
+.call-edu .ce-hold{margin-top:10px;}
+.call-edu .scroll{overflow-x:auto;}
+.call-edu table{border-collapse:collapse;width:100%;font-size:15px;}
+.call-edu th,.call-edu td{border-bottom:1px solid var(--ce-line);padding:10px 12px;text-align:left;vertical-align:top;background:transparent;}
+.call-edu th{font-size:14px;color:var(--ce-mute);font-weight:500;}
+.call-edu td:first-child{font-weight:700;white-space:nowrap;}
+.call-edu .tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:99px;white-space:nowrap;}
+.call-edu .t-live{background:var(--ce-blueSoft);color:var(--ce-blue);}
+.call-edu .t-sms{background:var(--ce-card);color:var(--ce-mute);border:1px solid var(--ce-line);}
+.call-edu .t-cb{background:var(--ce-blue);color:var(--ce-bg);}
+.call-edu .t-no{background:var(--ce-pinkSoft);color:var(--ce-pink);}
+.call-edu .types{display:grid;gap:16px;}
+.call-edu .type{border:1px solid var(--ce-line);border-radius:12px;padding:18px 20px;}
+.call-edu .type h3 em{font-style:normal;color:var(--ce-blue);margin-right:8px;}
+.call-edu .q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin:10px 0 0;}
+.call-edu .q dt{font-size:13px;color:var(--ce-mute);font-weight:700;margin-bottom:2px;}
+.call-edu .q dd{margin:0;font-size:15px;}
+.call-edu .q .full{grid-column:1/-1;}
+.call-edu .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;margin:8px 0 16px;}
+.call-edu .flow span{background:var(--ce-card);border:1px solid var(--ce-line);border-radius:6px;padding:4px 10px;}
+.call-edu .flow i{color:var(--ce-blue);font-style:normal;}
+.call-edu .note{font-size:14px;color:var(--ce-mute);}
+.call-edu .ce-h3gap{margin-top:28px;}
+@container (max-width:760px){.call-edu .route{grid-template-columns:minmax(0,1fr);gap:6px;}.call-edu .route::before{left:21px;right:auto;top:20px;bottom:20px;width:6px;height:auto;}.call-edu .st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 14px;text-align:left;align-items:center;}.call-edu .st b{margin:0;grid-row:span 2;}.call-edu .step{grid-template-columns:34px minmax(0,1fr);}.call-edu .step>div:last-child{grid-column:2;}.call-edu .grid2,.call-edu .q{grid-template-columns:minmax(0,1fr);}.call-edu td:first-child{white-space:normal;}}
+@container (max-width:600px){.call-edu table{font-size:13px;}.call-edu th,.call-edu td{padding:6px 4px;}.call-edu .ce-stack thead{display:none;}.call-edu .ce-stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ce-line);}.call-edu .ce-stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right;}.call-edu .ce-stack td::before{content:attr(data-l);color:var(--ce-mute);font-weight:500;text-align:left;flex:none;}}
 </style>
 </head>
 <body>

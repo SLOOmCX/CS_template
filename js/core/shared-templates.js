@@ -828,6 +828,7 @@ const CALL_SLOOMCB = `<div class="no-copy">
     </tbody></table>
   </div>
   </div>
+  <div class="grid2">${blueNote(D_SHARED["call__090"].name, D_SHARED["call__090"].body, "call__090", "shared")}${blueNote(D_SHARED["call__091"].name, D_SHARED["call__091"].body, "call__091", "shared")}</div>
 
   <div class="grp-h">CASE 1 · 주문 건 없음 → OB 진행 후 전화 주문 안내</div>
   <div class="cmp-table-wrap"><table class="cmp-table" style="table-layout:fixed"><colgroup><col style="width:50%"><col></colgroup><thead><tr><th class="cmp-corner">프로세스</th><th class="cmp-blue">참고 사항</th></tr></thead><tbody>
@@ -959,6 +960,140 @@ const CALL_SLOOMCB = `<div class="no-copy">
 → 대화창 내 [혜택 보기] > [고객센터] 클릭`)}</td></tr>
   </tbody></table></div>
 </div>`;
+
+/* 🎓 유선 상담 교육 — 유선 탭 call_edu (2026-12 추가)
+   - 멘트는 D_SHARED 기존 call__0NN 카드를 그대로 불러옴(원문 수정 시 자동 반영)
+   - 교육용 설명 문구는 call__060~095 (웹편집기로 수정 가능 · data-content-key)
+   - 레이아웃·모양은 교육 자료 기준 HTML을 따르며, CSS는 index.html의 .call-edu 범위로만 한정 */
+function ceCopy(btn){
+  const box=btn.closest(".ce-say");
+  const t=box?box.querySelector(".ce-say-t"):null;
+  if(!t||!navigator.clipboard) return;
+  navigator.clipboard.writeText(t.innerText).then(()=>{ btn.textContent="✓"; setTimeout(()=>{btn.textContent="📋";},1400); });
+}
+const CALL_EDU = (function(){
+  const D = k => D_SHARED[k];
+  const dk = k => ` data-content-key="${k}" data-content-brand="shared"`;
+  /* 멘트 말풍선(.say) — 기존 카드 본문, 앞에 상황 라벨(선택) */
+  const say = (k, pre) => `<div class="say ce-say"${dk(k)}><button class="ce-copy" onclick="event.stopPropagation();ceCopy(this)" title="복사">📋</button><span class="ce-say-t">${pre?`(${pre}) `:""}${D(k).body}</span></div>`;
+  const txt = k => `<p${dk(k)}>${D(k).body}</p>`;
+  const no = k => `<div class="no"${dk(k)}><b>${D(k).name}</b><br>${D(k).body}</div>`;
+  /* 본문 줄 중 '(예)'로 시작하는 줄은 말풍선으로 */
+  const boxBody = b => {
+    const out = []; let buf = [];
+    const flush = () => { if (buf.length) { out.push(`<div>${buf.join("\n")}</div>`); buf = []; } };
+    String(b).split("\n").forEach(l => {
+      if (/^\(예\)/.test(l.trim())) { flush(); out.push(`<div class="say">${l}</div>`); }
+      else buf.push(l);
+    });
+    flush();
+    return out.join("");
+  };
+  const box = (k, tag) => `<div class="box"${dk(k)}><${tag||"b"} class="ce-box-h">${D(k).name}</${tag||"b"}><div class="ce-pre">${boxBody(D(k).body)}</div></div>`;
+  const go = (href, label) => `<a href="${href}">${label}</a>`;
+  /* 단계 행: 번호 / 할 일 / 멘트 */
+  const step = (n, k, left, right) => `<div class="step" id="ce_s${n}"><div class="n">${n}</div><div${dk(k)}><h3>${D(k).name}</h3><div class="ce-pre">${D(k).body}</div>${left||""}</div><div>${right}</div></div>`;
+  /* 유형 카드: '<b>항목</b> : 내용' 줄 → dt/dd, '·'로 시작하는 줄은 앞 항목에 이어붙임 */
+  const typeCard = (k, extra) => {
+    const nm = String(D(k).name); const i = nm.indexOf(" · ");
+    const items = [];
+    String(D(k).body).split("\n").forEach(l => {
+      const mm = l.match(/^<b>(.+?)<\/b>\s*:?\s*(.*)$/);
+      if (mm) items.push({dt: mm[1], dd: mm[2]});
+      else if (items.length) items[items.length-1].dd += (items[items.length-1].dd ? "<br>" : "") + l;
+    });
+    const dl = items.map((it, j) => `<div${(j > 1 || it.dd.length > 70) ? ' class="full"' : ""}><dt>${it.dt}</dt><dd>${it.dd}</dd></div>`).join("") + (extra||"");
+    return `<div class="type"${dk(k)}><h3>${i > 0 ? `<em>${nm.slice(0, i)}</em>${nm.slice(i + 3)}` : nm}</h3><dl class="q">${dl}</dl></div>`;
+  };
+  /* 유선 구조표: '유형 | 슬룸 | 슬룸 외', [배지] */
+  const badge = s => "<span>" + String(s).replace(/\[([^\]]+)\]/g, (m, l) => {
+    const c = /상담사/.test(l) ? "t-live" : /채팅/.test(l) ? "t-no" : /콜백/.test(l) ? "t-cb" : "t-sms";
+    return `<span class="tag ${c}">${l}</span>`;
+  }) + "</span>";
+  const structTable = k => {
+    const rows = String(D(k).body).split("\n").map(r => r.trim()).filter(Boolean).map(r => {
+      const c = r.split("|").map(x => x.trim());
+      return c.length >= 3
+        ? `<tr><td data-l="문의 유형">${c[0]}</td><td data-l="슬룸">${badge(c[1])}</td><td data-l="슬룸 외">${badge(c[2])}</td></tr>`
+        : `<tr><td data-l="문의 유형">${c[0]}</td><td data-l="처리" colspan="2">${badge(c.slice(1).join(" "))}</td></tr>`;
+    }).join("");
+    return `<div class="scroll"${dk(k)}><table class="ce-stack"><thead><tr><th>문의 유형</th><th>슬룸</th><th>슬룸 외 브랜드</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  };
+  const flow = k => `<div class="flow"${dk(k)}>${String(D(k).body).split(/\s*→\s*/).map(s => `<span>${s}</span>`).join("<i>→</i>")}</div>`;
+  const ST = [["1","인사","브랜드명"],["2","본인 확인","성함·연락처"],["3","문의 파악","호응·공감"],["4","확인·보류","양해 후 대기"],["5","안내","결론 먼저"],["6","마무리","추가 문의·끝인사"],["7","후처리","설명·태그·문자"]];
+  const hold = `<div class="box ce-hold"${dk("call__072")}><b>${D("call__072").name}</b><div class="ce-pre">${D("call__072").body}</div></div>`;
+
+  return `<div class="no-copy call-edu">
+<header class="band top">
+<h1>🎓 유선 상담 교육</h1>
+<p class="lead"${dk("call__060")}>${D("call__060").body}</p>
+<div class="links">${go("#/call/call_all/c_ops","원문: 유선 표준 응대")}${go("#/call/call_sloomcb/c_sloomcb_route","원문: 슬룸 콜백 티켓 처리 프로세스")}</div>
+<nav class="route" aria-label="통화 7단계">${ST.map(s => `<a class="st" href="#/call/call_edu/ce_s${s[0]}" onclick="return jumpTo('ce_s${s[0]}')"><b>${s[0]}</b><span>${s[1]}</span><small>${s[2]}</small></a>`).join("")}</nav>
+</header>
+
+<section class="band sec" id="ce_0">
+<div class="sec-h"><h2>0. 시작 전에 꼭 알아둘 것</h2><p>전화로 받지 않는 문의와 브랜드별 차이부터 기억해 주세요.</p></div>
+<div class="grid2">${no("call__061")}${no("call__062")}</div>
+</section>
+
+<section class="band sec" id="ce_1">
+<div class="sec-h"><h2>1. 기본 통화 프로세스</h2><p${dk("call__063")}>${D("call__063").body}</p></div>
+${step("1","call__064","", say("call__001"))}
+${step("2","call__065", `<p class="ce-strong"${dk("call__071")}><b>${D("call__071").body}</b></p>`, say("call__002") + say("call__003","불일치") + say("call__005","확인 후"))}
+${step("3","call__066","", say("call__010") + say("call__011"))}
+${step("4","call__067","", say("call__007") + say("call__008","5분 경과") + say("call__009","돌아와서") + hold)}
+${step("5","call__068","", say("call__024","예"))}
+${step("6","call__069","", say("call__012") + say("call__006"))}
+${step("7","call__070","", box("call__073"))}
+<div class="grid2 ce-gap">
+<div class="box"${dk("call__058")}><h3>불만 응대 4단계</h3><div class="ce-pre">${D("call__058").body}</div></div>
+<div class="box"><h3>경고 · 선종료 멘트</h3>${say("call__013")}${say("call__014","경고 후 계속될 때, 관리자 가이드 하에")}</div>
+</div>
+${box("call__074","h3")}
+<div class="links">${go("#/call/call_all/c_basic","원문: 기본 유선 응대 지침")}</div>
+</section>
+
+<section class="band sec" id="ce_2">
+<div class="sec-h"><h2>2. 우리 유선 구조</h2><p${dk("call__075")}>${D("call__075").body}</p></div>
+${structTable("call__076")}
+<p class="note ce-mt"${dk("call__077")}>${D("call__077").body}</p>
+<div class="links">${go("#/call/call_all/c_ops","원문: 유선 상담 운영 기준")}${go("#/call/call_sloomcb/c_sloomcb_route","원문: 슬룸 유선 운영·유형별 라우팅")}</div>
+</section>
+
+<section class="band sec" id="ce_3">
+<div class="sec-h"><h2>3. IB(걸려온 전화) 유형별 가이드</h2><p${dk("call__078")}>${D("call__078").body}</p></div>
+<div class="types">
+${typeCard("call__079")}
+${typeCard("call__080", `<div class="full"><dt>멘트 예시</dt><dd>${say("call__022")}</dd></div>`)}
+${typeCard("call__081")}
+${typeCard("call__082")}
+${typeCard("call__083")}
+${typeCard("call__084")}
+${typeCard("call__085")}
+</div>
+<div class="links">${go("#/call/call_all/c_order","원문: 주문 변경")}${go("#/call/call_all/c_pay","원문: 결제 문의")}${go("#/call/call_all/c_member","원문: 회원 정보")}${go("#/call/call_all/c_call","원문: 전화 주문 유의사항")}</div>
+</section>
+
+<section class="band sec" id="ce_4">
+<div class="sec-h"><h2>4. OB(콜백) 유형별 가이드 · 슬룸</h2><p${dk("call__086")}>${D("call__086").body}</p></div>
+<h3>처리 순서</h3>
+${flow("call__087")}
+<p class="note ce-pre"${dk("call__088")}>${D("call__088").body}</p>
+<div class="types ce-mt">
+${typeCard("call__089", `<div class="full no"${dk("call__090")}><b>${D("call__090").name}</b><div class="ce-pre">${D("call__090").body}</div></div><div class="full"><dt>첫 멘트</dt><dd>${say("call__015")}</dd></div>`)}
+${box("call__091")}
+${typeCard("call__092")}
+</div>
+<div class="links">${go("#/call/call_sloomcb/c_sloomcb_6","원문: 콜백 6. 전화주문")}${go("#/call/call_sloomcb/c_sloomcb_5","원문: 콜백 5. 재회수 접수")}</div>
+${box("call__093")}
+<h3 class="ce-h3gap">그 외 사유로 전화를 걸 때 첫 멘트</h3>
+${say("call__016")}
+<p class="tip"${dk("call__094")}>${D("call__094").body}</p>
+<div class="box ce-gap"><h3${dk("call__095")}>${D("call__095").name}</h3><p class="tip"${dk("call__095")}>${D("call__095").body}</p>${say("call__018","사과")}${say("call__019","개봉·사용 여부 확인")}${say("call__020","포장 안내")}${say("call__021","방문 안내")}</div>
+<div class="links">${go("#/call/call_all/c_order_1","원문: 취소 후 배송")}</div>
+</section>
+</div>`;
+})();
 
 const DASH_HOME = `
   <h1>🏠 올릿 CS 응대 템플릿</h1>
