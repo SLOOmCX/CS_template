@@ -1055,7 +1055,7 @@ ${box("call__074","h3")}
 </section>
 
 <section class="band sec" id="ce_2">
-<div class="sec-h"><h2>2. 우리 유선 구조</h2><p${dk("call__075")}>${D("call__075").body}</p></div>
+<div class="sec-h"><h2>2. 슬룸 유선 구조</h2><p${dk("call__075")}>${D("call__075").body}</p></div>
 ${structTable("call__076")}
 <p class="note ce-mt"${dk("call__077")}>${D("call__077").body}</p>
 <div class="links">${go("#/call/call_all/c_ops","원문: 유선 상담 운영 기준")}${go("#/call/call_sloomcb/c_sloomcb_route","원문: 슬룸 유선 운영·유형별 라우팅")}</div>

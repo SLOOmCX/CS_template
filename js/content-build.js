@@ -84,7 +84,7 @@ const CALL_TREE = {
     {sub:true, label:"⑤ 안내", anchor:"ce_s5"},
     {sub:true, label:"⑥ 마무리", anchor:"ce_s6"},
     {sub:true, label:"⑦ 후처리", anchor:"ce_s7"},
-    {group:true, label:"2. 우리 유선 구조", anchor:"ce_2"},
+    {group:true, label:"2. 슬룸 유선 구조", anchor:"ce_2"},
     {group:true, label:"3. IB 유형별 가이드", anchor:"ce_3"},
     {group:true, label:"4. OB(콜백) 유형별 가이드", anchor:"ce_4"}
   ]},
