@@ -49,11 +49,9 @@ const BOARD_ALL = `
   ${macro(D_SHARED["board__037"].name, null, D_SHARED["board__037"].body, D_SHARED["board__037"].desc, "board__037", "shared")}
   <div class="grp-h" id="b_type_3">[슬룸] 100% 환불 이벤트 참여 안내</div>
   ${macro(D_SHARED["board__004"].name, null, D_SHARED["board__004"].body, D_SHARED["board__004"].desc, "board__004", "shared")}
-  <div class="grp-h" id="b_type_3c">[슬룸] 100% 환불 불가(참여 이력)</div>
+  <div class="grp-h" id="b_type_3c">[슬룸] 100% 환불 불가</div>
   ${macro(D_SHARED["board__040"].name, null, D_SHARED["board__040"].body, D_SHARED["board__040"].desc, "board__040", "shared")}
-  <div class="grp-h" id="b_type_3e">[슬룸] 100% 환불 불가(특가 주문)</div>
   ${macro(D_SHARED["board__046"].name, null, D_SHARED["board__046"].body, D_SHARED["board__046"].desc, "board__046", "shared")}
-  <div class="grp-h" id="b_type_3f">[슬룸] 100% 환불 불가(기간 경과)</div>
   ${macro(D_SHARED["board__047"].name, null, D_SHARED["board__047"].body, D_SHARED["board__047"].desc, "board__047", "shared")}
   <div class="grp-h" id="b_type_3a">[슬룸] 단순 배송일정 안내</div>
   ${macro(D_SHARED["board__041"].name, null, D_SHARED["board__041"].body, D_SHARED["board__041"].desc, "board__041", "shared")}
