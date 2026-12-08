@@ -1007,7 +1007,7 @@ const CALL_EDU = (function(){
   };
   /* 유선 구조표: '유형 | 슬룸 | 슬룸 외', [배지] */
   const badge = s => "<span>" + String(s).replace(/\[([^\]]+)\]/g, (m, l) => {
-    const c = /상담사/.test(l) ? "t-live" : /채팅/.test(l) ? "t-no" : /콜백/.test(l) ? "t-cb" : "t-sms";
+    const c = /CS매니저|상담사/.test(l) ? "t-live" : /채팅/.test(l) ? "t-no" : /콜백/.test(l) ? "t-cb" : "t-sms";
     return `<span class="tag ${c}">${l}</span>`;
   }) + "</span>";
   const structTable = k => {
