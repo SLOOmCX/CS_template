@@ -1040,15 +1040,16 @@ const CALL_EDU = (function(){
 <div class="sec-h"><h2>1. 기본 통화 프로세스</h2><p${dk("call__063")}>${D("call__063").body}</p></div>
 ${step("1","call__064","", say("call__001"))}
 ${step("2","call__065", `<p class="ce-strong"${dk("call__071")}><b>${D("call__071").body}</b></p>`, say("call__002") + say("call__003","불일치") + say("call__005","확인 후"))}
-${step("3","call__066","", say("call__010") + say("call__011"))}
+${step("3","call__066", `<ul class="tip ce-tips"${dk("call__096")}>${String(D("call__096").body).split("\n").filter(l => l.trim()).map(l => `<li>${l}</li>`).join("")}</ul>`, say("call__010") + say("call__011"))}
 ${step("4","call__067","", say("call__007") + say("call__008","5분 경과") + say("call__009","돌아와서") + hold)}
-${step("5","call__068","", say("call__024","예"))}
+${step("5","call__068", `<p class="tip"${dk("call__097")}>${D("call__097").body}</p>`, say("call__024","예"))}
 ${step("6","call__069","", say("call__012") + say("call__006"))}
 ${step("7","call__070","", box("call__073"))}
 <div class="grid2 ce-gap">
 <div class="box"${dk("call__058")}><h3>불만 응대 4단계</h3><div class="ce-pre">${D("call__058").body}</div></div>
 <div class="box"><h3>경고 · 선종료 멘트</h3>${say("call__013")}${say("call__014","경고 후 계속될 때, 관리자 가이드 하에")}</div>
 </div>
+<div class="box"${dk("call__098")}><h3>${D("call__098").name}</h3><dl class="q ce-q0">${String(D("call__098").body).split("\n").map(l => l.match(/^<b>(.+?)<\/b>\s*:?\s*(.*)$/)).filter(Boolean).map(mm => `<div><dt>${mm[1]}</dt><dd>${mm[2]}</dd></div>`).join("")}</dl></div>
 ${box("call__074","h3")}
 <div class="links">${go("#/call/call_all/c_basic","원문: 기본 유선 응대 지침")}</div>
 </section>
