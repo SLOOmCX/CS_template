@@ -51,6 +51,7 @@ const BOARD_ALL = `
   ${macro(D_SHARED["board__004"].name, null, D_SHARED["board__004"].body, D_SHARED["board__004"].desc, "board__004", "shared")}
   <div class="grp-h" id="b_type_3c">[슬룸] 100% 환불 불가</div>
   ${macro(D_SHARED["board__040"].name, null, D_SHARED["board__040"].body, D_SHARED["board__040"].desc, "board__040", "shared")}
+  ${macro(D_SHARED["board__048"].name, null, D_SHARED["board__048"].body, D_SHARED["board__048"].desc, "board__048", "shared")}
   ${macro(D_SHARED["board__046"].name, null, D_SHARED["board__046"].body, D_SHARED["board__046"].desc, "board__046", "shared")}
   ${macro(D_SHARED["board__047"].name, null, D_SHARED["board__047"].body, D_SHARED["board__047"].desc, "board__047", "shared")}
   <div class="grp-h" id="b_type_3a">[슬룸] 단순 배송일정 안내</div>
