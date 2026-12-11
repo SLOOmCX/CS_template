@@ -625,9 +625,9 @@ body.olit-edit-mode .page [data-content-key]:hover:after{
 .call-edu .box+.box,.call-edu .grid2+.box{margin-top:calc(18px*var(--ce-k));}
 .call-edu .grid2>.box+.box{margin-top:0;} /* 2열 박스 쌍: 오른쪽 박스에 .box+.box 위 여백이 붙어 윗선이 어긋나던 문제 */
 .call-edu .ce-box-h{display:block;margin-bottom:calc(6px*var(--ce-k));}
-.call-edu .ce-hold{display:grid;grid-template-columns:auto minmax(0,1fr);gap:calc(18px*var(--ce-k)) calc(24px*var(--ce-k));align-items:start;margin:0 0 calc(18px*var(--ce-k));}
-.call-edu .ce-shots{display:flex;flex-wrap:wrap;gap:12px;}
-.call-edu .ce-shots figure{margin:0;width:150px;max-width:calc(50% - 6px);}
+.call-edu .ce-hold{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:calc(18px*var(--ce-k)) calc(24px*var(--ce-k));align-items:start;margin:0 0 calc(18px*var(--ce-k));}
+.call-edu .ce-shots{display:flex;gap:12px;}
+.call-edu .ce-shots figure{margin:0;flex:1 1 0;max-width:240px;}
 .call-edu .ce-shots a{display:block;}
 .call-edu .ce-shots img{display:block;width:100%;height:auto;border:1px solid var(--ce-line);border-radius:6px;}
 .call-edu .ce-shots a:hover img{border-color:var(--ce-blue);}
