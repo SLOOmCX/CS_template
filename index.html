@@ -626,6 +626,12 @@ body.olit-edit-mode .page [data-content-key]:hover:after{
 .call-edu .grid2>.box+.box{margin-top:0;} /* 2열 박스 쌍: 오른쪽 박스에 .box+.box 위 여백이 붙어 윗선이 어긋나던 문제 */
 .call-edu .ce-box-h{display:block;margin-bottom:calc(6px*var(--ce-k));}
 .call-edu .ce-hold{margin-top:calc(10px*var(--ce-k));}
+.call-edu .ce-shots{display:flex;flex-wrap:wrap;gap:12px;margin-top:calc(14px*var(--ce-k));}
+.call-edu .ce-shots figure{margin:0;width:150px;max-width:calc(50% - 6px);}
+.call-edu .ce-shots a{display:block;}
+.call-edu .ce-shots img{display:block;width:100%;height:auto;border:1px solid var(--ce-line);border-radius:6px;}
+.call-edu .ce-shots a:hover img{border-color:var(--ce-blue);}
+.call-edu .ce-shots figcaption{font-size:11.5px;color:var(--ce-mute);text-align:center;margin-top:4px;line-height:1.4;}
 .call-edu .scroll{overflow-x:auto;}
 .call-edu table{border-collapse:collapse;width:100%;font-size:12.5px;}
 .call-edu th,.call-edu td{border-bottom:1px solid var(--ce-line);padding:calc(10px*var(--ce-k)) calc(12px*var(--ce-k));text-align:left;vertical-align:top;background:transparent;}

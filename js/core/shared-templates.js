@@ -1026,6 +1026,7 @@ const CALL_EDU = (function(){
   };
   const flow = k => `<div class="flow"${dk(k)}>${String(D(k).body).split(/\s*→\s*/).map(s => `<span>${s}</span>`).join("<i>→</i>")}</div>`;
   const ST = [["1","인사","브랜드명"],["2","본인 확인","성함·연락처"],["3","문의 파악","호응·공감"],["4","확인·보류","양해 후 대기"],["5","안내","결론 먼저"],["6","마무리","추가 문의·끝인사"],["7","후처리","설명·태그·문자"]];
+  const holdShots = `<div class="ce-shots">${[["call_hold_pause","⏸ 눌러 보류","채널톡 통화 중 화면 — 일시정지(⏸) 버튼"],["call_hold_play","보류 중 · ▶ 눌러 해제","채널톡 보류 중 화면 — 보류 중 표시와 재생(▶) 버튼"]].map(i => `<figure><a href="assets/img/${i[0]}.png" target="_blank" rel="noopener"><img src="assets/img/${i[0]}.png" alt="${i[2]}" loading="lazy"></a><figcaption>${i[1]}</figcaption></figure>`).join("")}</div>`;
   const hold = `<div class="box ce-hold"${dk("call__072")}><b>${D("call__072").name}</b><div class="ce-pre">${D("call__072").body}</div></div>`;
 
   return `<div class="no-copy call-edu">
@@ -1046,7 +1047,7 @@ const CALL_EDU = (function(){
 ${step("1","call__064","", say("call__001"))}
 ${step("2","call__065", `<p class="ce-strong"${dk("call__071")}><b>${D("call__071").body}</b></p>`, say("call__002") + say("call__003","불일치") + say("call__005","확인 후"))}
 ${step("3","call__066", `<ul class="tip ce-tips"${dk("call__096")}>${String(D("call__096").body).split("\n").filter(l => l.trim()).map(l => `<li>${l}</li>`).join("")}</ul>`, say("call__010") + say("call__011"))}
-${step("4","call__067","", say("call__007") + say("call__008","5분 경과") + say("call__009","돌아와서") + hold)}
+${step("4","call__067",holdShots, say("call__007") + say("call__008","5분 경과") + say("call__009","돌아와서") + hold)}
 ${step("5","call__068", `<p class="tip"${dk("call__097")}>${D("call__097").body}</p>`, say("call__024","예"))}
 ${step("6","call__069","", say("call__012") + say("call__006"))}
 ${step("7","call__070","", box("call__073"))}
