@@ -208,7 +208,6 @@ const REF_AS = `
 <tr><td>넥숄더 프로</td><td>27,250원</td><td>43,600원</td></tr>
 <tr><td>손편한케어</td><td>27,250원</td><td>43,600원</td></tr>
 <tr><td>종아리편한케어</td><td>37,250원</td><td>59,600원</td></tr>
-<tr><td>눈편한케어</td><td>17,480원</td><td>27,960원</td></tr>
 <tr><td>목 마사지 베게 V2</td><td>29,750원</td><td>47,600원</td></tr>
 <tr><td>골반 마사지기</td><td>49,750원</td><td>79,600원</td></tr>
 <tr><td>팔꿈치 마사지기</td><td>39,750원</td><td>63,600원</td></tr>
@@ -218,6 +217,7 @@ const REF_AS = `
 <tr><td>허리편한케어 마스터 *</td><td>44,750원</td><td>71,600원</td></tr>
 <tr><td>넥숄더힐링케어V1 *</td><td>24,750원</td><td>39,600원</td></tr>
 <tr><td>넥숄더힐링케어V2 *</td><td>29,750원</td><td>47,600원</td></tr>
+<tr><td>눈편한케어 *</td><td>17,480원</td><td>27,960원</td></tr>
 </tbody></table>
   ${caution(`* 단종확정이지만 현재 교환재고 O — 재고 소진 시점부터 EDGE CASE로 전환되므로 상담 시 재고 재확인 권장`)}
   ${caution(`❌ <b>유상 교환 불가 제품</b> (교환재고 소진) — 아래 제품은 가격 안내 없이 <a class="jump-link" href="#edgeDiscon" onclick="return jumpTo('edgeDiscon')">🚨 [단종] EDGE CASE</a>로 이동\n넥프레쉬 · 물멍 가습기 · 등허리 힐링케어 · 목베개 프로 · 멀티 릴렉스 체어 · 발편한케어V2_M사이즈 · 발편한케어V2_L사이즈`)}
