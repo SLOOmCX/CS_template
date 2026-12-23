@@ -154,7 +154,7 @@ const COMMON_ALL = `
   <div class="grid2">${macro(D_SHARED["cmn_all__029"].name, D_SHARED["cmn_all__029"].tag, D_SHARED["cmn_all__029"].body, D_SHARED["cmn_all__029"].desc, "cmn_all__029", "shared")}${macro(D_SHARED["cmn_all__030"].name, D_SHARED["cmn_all__030"].tag, D_SHARED["cmn_all__030"].body, D_SHARED["cmn_all__030"].desc, "cmn_all__030", "shared")}</div>
   ${macro(D_SHARED["cmn_all__031"].name, D_SHARED["cmn_all__031"].tag, D_SHARED["cmn_all__031"].body, D_SHARED["cmn_all__031"].desc, "cmn_all__031", "shared")}
   <div class="grp-h" id="c_ship_2">2. 미배송 / 오배송 문의</div>
-  ${guide(`자사몰·물류센터(<a href="https://seller.poomgo.com/login?redirect=%2F" target="_blank">품고</a> 또는 정석) 주문내역에서 송장번호 확인 → 해당 택배사(CJ대한통운·로젠택배) 송장 조회로 배송 상태·흐름 확인<br><br>💡 배송 흐름 정상 여부에 따라 분기 : <b>사과 표현</b> 템플릿 공통 사용 후, <b>정상 흐름</b>이면 '배송완료 상태 안내', <b>비정상 흐름</b>이면 '물류사 확인 안내' 템플릿 사용`)}
+  ${guide(`자사몰·물류센터(<a href="https://seller.poomgo.com/login?redirect=%2F" target="_blank">품고</a> 또는 정석) 주문내역에서 송장번호 확인 → 해당 택배사(로젠택배) 송장 조회로 배송 상태·흐름 확인<br><br>💡 배송 흐름 정상 여부에 따라 분기 : <b>사과 표현</b> 템플릿 공통 사용 후, <b>정상 흐름</b>이면 '배송완료 상태 안내', <b>비정상 흐름</b>이면 '물류사 확인 안내' 템플릿 사용`)}
   <div class="grid2">${macro(D_SHARED["cmn_all__032"].name, D_SHARED["cmn_all__032"].tag, D_SHARED["cmn_all__032"].body, D_SHARED["cmn_all__032"].desc, "cmn_all__032", "shared")}${macro(D_SHARED["cmn_all__033"].name, D_SHARED["cmn_all__033"].tag, D_SHARED["cmn_all__033"].body, D_SHARED["cmn_all__033"].desc, "cmn_all__033", "shared")}</div>
   <div class="grid2">${macro(D_SHARED["cmn_all__064"].name, D_SHARED["cmn_all__064"].tag, D_SHARED["cmn_all__064"].body, D_SHARED["cmn_all__064"].desc, "cmn_all__064", "shared")}</div>
   <div class="grp-h" id="c_ship_3">3. 분리배송 안내</div>
@@ -250,10 +250,10 @@ const HOL_OPS_TEMP = (function(){
     {group:"정석로지스", sub:"출고-제주(읍면리)", values:[false,false,false,false,true,true,false,false,false,false,true]},
     {group:"품고", sub:"B2C 출고", first:true, rowspan:2, tint:"poomgo", values:[true,true,true,true,{limited:"23시 조기마감"},true,true,true,{limited:"23시 조기마감"},true,true]},
     {group:"품고", sub:"B2B", values:[true,true,false,false,false,true,true,true,false,false,false]},
-    {group:"CJ대한통운", sub:"집하(일반)", first:true, rowspan:4, tint:"cj", values:[true,true,true,true,true,true,true,true,true,true,true]},
-    {group:"CJ대한통운", sub:"배송", values:[true,true,{limited:"읍면리배송X"},{limited:"읍면리배송X"},{limited:"읍면리배송X"},true,true,true,{limited:"읍면리배송X"},true,{limited:"읍면리배송X"}]},
-    {group:"CJ대한통운", sub:"제주, 도서", values:[false,false,false,false,true,true,true,false,true,false,true]},
-    {group:"CJ대한통운", sub:"반품 회수", values:[true,true,false,false,false,true,true,true,false,true,false]},
+    {group:"로젠택배", sub:"집하(일반)", first:true, rowspan:4, tint:"cj", values:[true,true,true,true,true,true,true,true,true,true,true]},
+    {group:"로젠택배", sub:"배송", values:[true,true,{limited:"읍면리배송X"},{limited:"읍면리배송X"},{limited:"읍면리배송X"},true,true,true,{limited:"읍면리배송X"},true,{limited:"읍면리배송X"}]},
+    {group:"로젠택배", sub:"제주, 도서", values:[false,false,false,false,true,true,true,false,true,false,true]},
+    {group:"로젠택배", sub:"반품 회수", values:[true,true,false,false,false,true,true,true,false,true,false]},
     {label:"N배송 예상 노출일", colspan2:true, tint:"naver", values:["10/2","10/3~6","10/4~6","10/5~6","10/6~7","10/7","10/8","10/9","10/10~12","10/11~12","10/12~13"]}
   ];
   function cell(v){
@@ -288,7 +288,7 @@ const HOL_OPS_TEMP = (function(){
 
   return `
   <h1>🍂 10월 연휴·공휴일 배송·회수 운영 안내 <span class="sec-badge common" style="margin-left:4px">임시 · 연휴 후 삭제 예정</span></h1>
-  <div class="sub">2026년 10월 개천절·대체공휴일·한글날 · 전 브랜드 공통 · 정석로지스·품고·CJ대한통운 공유 일정 기준</div>
+  <div class="sub">2026년 10월 개천절·대체공휴일·한글날 · 전 브랜드 공통 · 정석로지스·품고·로젠택배 공유 일정 기준</div>
 
   ${secTitle("📅","물류센터 공유 배송·회수 일정표","전 브랜드 공통","cs_sched")}
   ${scheduleTable}
@@ -303,7 +303,7 @@ const HOL_OPS_TEMP = (function(){
 → 증정품 재고 부족으로 인한 미출고 발생에 특히 유의 부탁드립니다.
 
 <b>물류센터별 일정 차이</b>
-→ 정석로지스·품고·CJ대한통운 일정이 서로 다르니, 문의 유형에 맞는 행을 위 표에서 확인해 안내해주세요.`)}
+→ 정석로지스·품고·로젠택배 일정이 서로 다르니, 문의 유형에 맞는 행을 위 표에서 확인해 안내해주세요.`)}
 
   ${secTitle("📨","고객 응대 템플릿",null,"cs_tpl")}
 
@@ -311,7 +311,7 @@ const HOL_OPS_TEMP = (function(){
   ${macro("", "배송_출고_10월연휴", `10월 연휴 및 공휴일 전후 택배 물량 증가 및 지역별 배송 일정에 따라 배송이 평소보다 지연될 수 있는 점 양해 부탁드립니다. 🙇`, `배송 일정 소요 안내 시 사용`)}
 
   <div class="grp-h" id="cs_2">② 회수(수거) 추가 소요 안내</div>
-  ${macro("", "포장회수_10월연휴", `📦 10월 연휴 및 공휴일 전후로 택배사(CJ대한통운) 수거 방문이 기존보다 며칠 더 지연될 수 있는 점 양해 부탁드립니다.`, `회수(수거) 추가 소요 안내 시 사용`)}
+  ${macro("", "포장회수_10월연휴", `📦 10월 연휴 및 공휴일 전후로 택배사(로젠택배) 수거 방문이 기존보다 며칠 더 지연될 수 있는 점 양해 부탁드립니다.`, `회수(수거) 추가 소요 안내 시 사용`)}
 `;
 })();
 const CALL_ALL = `<div class="no-copy">
@@ -374,7 +374,7 @@ subcard(D_SHARED["call__024"].name, D_SHARED["call__024"].tag, D_SHARED["call__0
 
 ▶ 운송장번호 : (기재)
 ▶ 배송사원 : (성함/연락처)
-▶ 택배사 고객센터 : (CJ대한통운 1588-1255 / 로젠택배 1588-9988 중 기재)
+▶ 택배사 고객센터 : 로젠택배 1588-9988
 
 감사합니다.`)}
 
@@ -558,7 +558,7 @@ const CALL_SLOOMCB = `<div class="no-copy">
 
 ▶ 운송장번호 : (기재)
 ▶ 배송사원 : (성함/연락처)
-▶ 택배사 고객센터 : (CJ대한통운 1588-1255 / 로젠택배 1588-9988 중 기재)
+▶ 택배사 고객센터 : 로젠택배 1588-9988
 
 해당 내용 참고를 부탁드리며, 이 외의 자세한 배송 문의는 위 택배사측으로 문의를 부탁드립니다.
 감사합니다.`)}</td></tr>
@@ -712,7 +712,7 @@ const CALL_SLOOMCB = `<div class="no-copy">
 
 ▶ 운송장번호 : (기재)
 ▶ 배송사원 : (성함/연락처)
-▶ 택배사 고객센터 : (CJ대한통운 1588-1255 / 로젠택배 1588-9988 중 기재)
+▶ 택배사 고객센터 : 로젠택배 1588-9988
 
 번거로우시겠지만 해당 정보로 택배사 측에 기사 과실에 따른 주소 오배송·분실 여부 문의 부탁드립니다.`)}</td></tr>
   </tbody></table></div>
