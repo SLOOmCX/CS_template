@@ -140,12 +140,12 @@ subcard(D_DRMANS["drmans_as__016"].name, D_DRMANS["drmans_as__016"].tag, D_DRMAN
   ${caution(`📝 근거/비고: 액체 화장품이 아닌 물리 용품이라 별도 유형 필요. 전동 여부는 실물 확인 후 CS팀 재확인 필요(전동이면 '작동 불량' 유형 추가 필요).`)}
 
   ${secTitle("3","포장 및 회수 안내",null,"sec_pack")}
+  ${guide(`💡 복합 사유(불량 + 단순변심) 반품도 불량 제품이 있으면 불량 기준으로 처리`)}
   ${macro(D_DRMANS["drmans_as__017"].name, D_DRMANS["drmans_as__017"].tag, D_DRMANS["drmans_as__017"].body, D_DRMANS["drmans_as__017"].desc, "drmans_as__017", "drmans")}
   <div class="grid2">
     ${col("blue","🔹 반품 시 회수지 확인",subcard(D_DRMANS["drmans_side__007"].name, D_DRMANS["drmans_side__007"].tag, D_DRMANS["drmans_side__007"].body, D_DRMANS["drmans_side__007"].desc, "drmans_side__007", "drmans"))}
     ${col("pink","🔹 교환 시 회수지 확인",subcard(D_DRMANS["drmans_exchange__010"].name, D_DRMANS["drmans_exchange__010"].tag, D_DRMANS["drmans_exchange__010"].body, D_DRMANS["drmans_exchange__010"].desc, "drmans_exchange__010", "drmans"))}
   </div>
-  <div class="stack">${col("gray","💡 복합 유형 (예: 불량 반품 + 단순변심 반품)", subcard(D_DRMANS["drmans_refund__009"].name, D_DRMANS["drmans_refund__009"].tag, D_DRMANS["drmans_refund__009"].body, D_DRMANS["drmans_refund__009"].desc, "drmans_refund__009", "drmans"))}</div>
   ${caution(`📝 [통합판] 화장품류·용품류 두 카테고리에 걸쳐 있어 카테고리 라벨만 구분(용기 형태별 세부 문구는 생략).`)}
 
   ${secTitle("4","교환/반품 안내",null,"sec_refund")}

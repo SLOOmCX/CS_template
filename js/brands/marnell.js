@@ -165,12 +165,12 @@ subcard(D_MARNELL["marnell_as__021"].name, D_MARNELL["marnell_as__021"].tag, D_M
   ${caution(`📝 근거/비고: 공식몰 기준 현재 품절 상태 — 재입고 시 유효한 유형으로 남겨둠.`)}
 
   ${secTitle("3","포장 및 회수 안내",null,"sec_pack")}
+  ${guide(`💡 복합 사유(불량 + 단순변심) 반품도 불량 제품이 있으면 불량 기준으로 처리`)}
   ${macro(D_MARNELL["marnell_as__022"].name, D_MARNELL["marnell_as__022"].tag, D_MARNELL["marnell_as__022"].body, D_MARNELL["marnell_as__022"].desc, "marnell_as__022", "marnell")}
   <div class="grid2">
     ${col("blue","🔹 반품 시 회수지 확인",subcard(D_MARNELL["marnell_side__007"].name, D_MARNELL["marnell_side__007"].tag, D_MARNELL["marnell_side__007"].body, D_MARNELL["marnell_side__007"].desc, "marnell_side__007", "marnell"))}
     ${col("pink","🔹 교환 시 회수지 확인",subcard(D_MARNELL["marnell_exchange__010"].name, D_MARNELL["marnell_exchange__010"].tag, D_MARNELL["marnell_exchange__010"].body, D_MARNELL["marnell_exchange__010"].desc, "marnell_exchange__010", "marnell"))}
   </div>
-  <div class="stack">${col("gray","💡 복합 유형 (예: 불량 반품 + 단순변심 반품)", subcard(D_MARNELL["marnell_refund__009"].name, D_MARNELL["marnell_refund__009"].tag, D_MARNELL["marnell_refund__009"].body, D_MARNELL["marnell_refund__009"].desc, "marnell_refund__009", "marnell"))}</div>
   ${caution(`📝 [통합판] 화장품류 카테고리 문구 + 세트 구성 상품(리무빙컬) 예외 한 줄 추가. 속눈썹영양제·주름패치(품절)도 동일 화장품류 문구 적용.`)}
 
   ${secTitle("4","교환/반품 안내",null,"sec_refund")}

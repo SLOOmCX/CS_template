@@ -61,9 +61,9 @@ subcard(D_DRAMANG["dramang_100refund__013"].name, D_DRAMANG["dramang_100refund__
   ${secTitle("2","동일 상품 2개 이상 (1+1 포함)",null,"secMulti")}
   ${macro(D_DRAMANG["dramang_100refund__014"].name, D_DRAMANG["dramang_100refund__014"].tag, D_DRAMANG["dramang_100refund__014"].body, D_DRAMANG["dramang_100refund__014"].desc, "dramang_100refund__014", "dramang")}
   <div class="grid2">${col("pink","a. 체험 제품 1개만 사용 (부분)",
-subcard(D_DRAMANG["dramang_100refund__015"].name, D_DRAMANG["dramang_100refund__015"].tag, D_DRAMANG["dramang_100refund__015"].body, D_DRAMANG["dramang_100refund__015"].desc, "dramang_100refund__015", "dramang") + subcard(D_DRAMANG["dramang_100refund__016"].name, D_DRAMANG["dramang_100refund__016"].tag, D_DRAMANG["dramang_100refund__016"].body, D_DRAMANG["dramang_100refund__016"].desc, "dramang_100refund__016", "dramang") + subcard(D_DRAMANG["dramang_100refund__017"].name, D_DRAMANG["dramang_100refund__017"].tag, D_DRAMANG["dramang_100refund__017"].body, D_DRAMANG["dramang_100refund__017"].desc, "dramang_100refund__017", "dramang") + guide(`🎁 증정품 회수 X`)
+subcard(D_DRAMANG["dramang_100refund__015"].name, D_DRAMANG["dramang_100refund__015"].tag, D_DRAMANG["dramang_100refund__015"].body, D_DRAMANG["dramang_100refund__015"].desc, "dramang_100refund__015", "dramang") + subcard(D_DRAMANG["dramang_100refund__016"].name, D_DRAMANG["dramang_100refund__016"].tag, D_DRAMANG["dramang_100refund__016"].body, D_DRAMANG["dramang_100refund__016"].desc, "dramang_100refund__016", "dramang") + subcard(D_DRAMANG["dramang_100refund__013"].name, D_DRAMANG["dramang_100refund__013"].tag, D_DRAMANG["dramang_100refund__013"].body, D_DRAMANG["dramang_100refund__013"].desc, "dramang_100refund__013", "dramang") + guide(`🎁 증정품 회수 X`)
 )}${col("blue","b. 체험 1개 외 추가 사용",
-subcard(D_DRAMANG["dramang_100refund__018"].name, D_DRAMANG["dramang_100refund__018"].tag, D_DRAMANG["dramang_100refund__018"].body, D_DRAMANG["dramang_100refund__018"].desc, "dramang_100refund__018", "dramang") + subcard(D_DRAMANG["dramang_100refund__019"].name, D_DRAMANG["dramang_100refund__019"].tag, D_DRAMANG["dramang_100refund__019"].body, D_DRAMANG["dramang_100refund__019"].desc, "dramang_100refund__019", "dramang") + subcard(D_DRAMANG["dramang_100refund__020"].name, D_DRAMANG["dramang_100refund__020"].tag, D_DRAMANG["dramang_100refund__020"].body, D_DRAMANG["dramang_100refund__020"].desc, "dramang_100refund__020", "dramang") + subcard(D_DRAMANG["dramang_100refund__021"].name, D_DRAMANG["dramang_100refund__021"].tag, D_DRAMANG["dramang_100refund__021"].body, D_DRAMANG["dramang_100refund__021"].desc, "dramang_100refund__021", "dramang") + '<div class="note-tight">' + guide(`🎁 증정품 회수 X`) + guide(`- 체험 1개 외 1개 추가 개봉 → 개봉 제품 2개 중 1개는 고객 부담, 반품 배송비 6,000원 부담
+subcard(D_DRAMANG["dramang_100refund__018"].name, D_DRAMANG["dramang_100refund__018"].tag, D_DRAMANG["dramang_100refund__018"].body, D_DRAMANG["dramang_100refund__018"].desc, "dramang_100refund__018", "dramang") + subcard(D_DRAMANG["dramang_100refund__019"].name, D_DRAMANG["dramang_100refund__019"].tag, D_DRAMANG["dramang_100refund__019"].body, D_DRAMANG["dramang_100refund__019"].desc, "dramang_100refund__019", "dramang") + subcard(D_DRAMANG["dramang_100refund__020"].name, D_DRAMANG["dramang_100refund__020"].tag, D_DRAMANG["dramang_100refund__020"].body, D_DRAMANG["dramang_100refund__020"].desc, "dramang_100refund__020", "dramang") + subcard(D_DRAMANG["dramang_100refund__013"].name, D_DRAMANG["dramang_100refund__013"].tag, D_DRAMANG["dramang_100refund__013"].body, D_DRAMANG["dramang_100refund__013"].desc, "dramang_100refund__013", "dramang") + '<div class="note-tight">' + guide(`🎁 증정품 회수 X`) + guide(`- 체험 1개 외 1개 추가 개봉 → 개봉 제품 2개 중 1개는 고객 부담, 반품 배송비 6,000원 부담
 - n개 추가 개봉 → n개-1 (1개는 100% 환불 적용) 만큼 차감
 ※ 상품 차감 기준 : 자사몰 1개 정가 기준`) + '</div>'
 )}</div>
@@ -77,7 +77,7 @@ subcard(D_DRAMANG["dramang_100refund__018"].name, D_DRAMANG["dramang_100refund__
   ${col("blue","반품 배송비 안내",
 subcard(D_DRAMANG["dramang_100refund__024"].name, D_DRAMANG["dramang_100refund__024"].tag, D_DRAMANG["dramang_100refund__024"].body, D_DRAMANG["dramang_100refund__024"].desc, "dramang_100refund__024", "dramang") + subcard(D_DRAMANG["dramang_100refund__025"].name, D_DRAMANG["dramang_100refund__025"].tag, D_DRAMANG["dramang_100refund__025"].body, D_DRAMANG["dramang_100refund__025"].desc, "dramang_100refund__025", "dramang")
 )}${col("blue","포장 및 회수 안내",
-subcard(D_DRAMANG["dramang_100refund__026"].name, D_DRAMANG["dramang_100refund__026"].tag, D_DRAMANG["dramang_100refund__026"].body, D_DRAMANG["dramang_100refund__026"].desc, "dramang_100refund__026", "dramang")
+subcard(D_DRAMANG["dramang_100refund__013"].name, D_DRAMANG["dramang_100refund__013"].tag, D_DRAMANG["dramang_100refund__013"].body, D_DRAMANG["dramang_100refund__013"].desc, "dramang_100refund__013", "dramang")
  + guide(`🎁 증정품 회수 O`))}
   ${secTitle("4","기타 유형",null,"secExc")}
   <div class="grp-h">⚠️ 전액 환불 불가 안내</div>
@@ -229,12 +229,12 @@ subcard(D_DRAMANG["dramang_as__012"].name, D_DRAMANG["dramang_as__012"].tag, D_D
   ${caution(`📝 근거/비고: 방수 기능이 핵심 스펙이라 방수 불량은 인정 비중 높을 것으로 예상, 검수 기준 CS팀 확인 필요.`)}
 
   ${secTitle("3","포장 및 회수 안내",null,"sec_pack")}
+  ${guide(`💡 복합 사유(불량 + 단순변심) 반품도 불량 제품이 있으면 불량 기준으로 처리`)}
   ${macro(D_DRAMANG["dramang_as__013"].name, D_DRAMANG["dramang_as__013"].tag, D_DRAMANG["dramang_as__013"].body, D_DRAMANG["dramang_as__013"].desc, "dramang_as__013", "dramang")}
   <div class="grid2">
     ${col("blue","🔹 반품 시 회수지 확인",subcard(D_DRAMANG["dramang_100refund__029"].name, D_DRAMANG["dramang_100refund__029"].tag, D_DRAMANG["dramang_100refund__029"].body, D_DRAMANG["dramang_100refund__029"].desc, "dramang_100refund__029", "dramang"))}
     ${col("pink","🔹 교환 시 회수지 확인",subcard(D_DRAMANG["dramang_exchange__010"].name, D_DRAMANG["dramang_exchange__010"].tag, D_DRAMANG["dramang_exchange__010"].body, D_DRAMANG["dramang_exchange__010"].desc, "dramang_exchange__010", "dramang"))}
   </div>
-  <div class="stack">${col("gray","💡 복합 유형 (예: 불량 반품 + 단순변심 반품)", subcard(D_DRAMANG["dramang_refund__009"].name, D_DRAMANG["dramang_refund__009"].tag, D_DRAMANG["dramang_refund__009"].body, D_DRAMANG["dramang_refund__009"].desc, "dramang_refund__009", "dramang"))}</div>
   ${caution(`📝 [통합판] 용품류 카테고리 문구 그대로 적용.`)}
 
   ${secTitle("4","교환/반품 안내",null,"sec_refund")}

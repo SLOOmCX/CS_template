@@ -411,7 +411,7 @@ const REF_SIDE = `
   ${secTitle("2","포장 및 회수 안내",null,null)}
   <div class="grid2">
 ${col("blue","🔹 포장 · 회수 안내",
-subcard(D_SLOOM["slm_side__003"].name, D_SLOOM["slm_side__003"].tag, D_SLOOM["slm_side__003"].body, D_SLOOM["slm_side__003"].desc, "slm_side__003", "sloom")
+subcard(D_SLOOM["slm_side__014"].name, D_SLOOM["slm_side__014"].tag, D_SLOOM["slm_side__014"].body, D_SLOOM["slm_side__014"].desc, "slm_side__014", "sloom")
 )}
 ${col("gray","회수지 확인 필요 시",
 subcard(D_SLOOM["slm_side__004"].name, D_SLOOM["slm_side__004"].tag, D_SLOOM["slm_side__004"].body, D_SLOOM["slm_side__004"].desc, "slm_side__004", "sloom")
