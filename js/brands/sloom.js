@@ -296,7 +296,7 @@ const SLM_MERGE_TEMPLATE = `
     <tr><td class="cond">제품 <b>불량</b> (사용·수령일 무관)</td><td class="ar">→</td><td><span class="bdg b-pink">불량 AS 교환/반품</span></td></tr>
     </tbody></table>
     <div class="branch-note">※ 100% 환불 이벤트는 신청 이력이 없는 경우에만 가능합니다.</div>
-    <div class="branch-note">※ 다품목 주문 시 사유 확인은 품목별 개별 적용. 불량 품목이 섞여 있는 경우 → <a class="jump-link" href="#">불량 AS 교환/반품 – 복합 유형</a>으로 이동 (배송비는 업체귀책 기준 적용)</div>
+    <div class="branch-note">※ 다품목 주문 시 사유 확인은 품목별 개별 적용. 불량 품목이 섞여 있는 경우 → <a class="jump-link" href="#">불량 AS 교환/반품</a>으로 이동해 불량 기준으로 처리 (배송비는 업체귀책 기준 적용)</div>
   </div>
   <div style="margin-top:12px">${caution(`▶ 교환/반품 의사 확인 후 → 2. 전체/부분 방식 안내부터 진행`)}</div>
 
