@@ -61,7 +61,7 @@ const MARNELL_DEFECT = `
   <div class="flow-diagram"><div class="fd-box">1. 불량 유형 확인</div><div class="fd-arrow">▶</div><div class="fd-box">2. 사진·영상 증빙 요청</div><div class="fd-arrow">▶</div><div class="fd-box">3. 불량 인정/미인정 분기</div><div class="fd-arrow">▶</div><div class="fd-box">4. 포장 및 회수 안내</div><div class="fd-arrow">▶</div><div class="fd-box">5. 교환 : 재출고 일정 안내<br>반품 : 환불 일정 안내</div></div>
 
   ${secTitle("1","불량 유형 확인",null,"sec_type")}
-  <table class="astbl"><thead><tr><th>제품유형</th><th>대표 불량 유형</th></tr></thead><tbody><tr><td rowspan="3" style="width:260px">리무빙컬 매직 앰플&브러시</td><td>브러시 파손(빗살 휘어짐·부러짐)</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">앰플 용기 파손·누출</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">앰플 내용물 변질(변색·냄새 변화·분리)</td></tr><tr><td rowspan="2" style="width:260px">마그네슘 슬리밍 부스터</td><td>펌프·캡 작동 불량 / 용기 파손</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">내용물 변질(변색·냄새 변화·분리)</td></tr><tr><td style="width:260px">듀얼 블랙 속눈썹 영양제(현재 품절)</td><td>브러시·용기 불량 / 내용물 변질</td></tr><tr><td style="width:260px">올인원 주름 패치(현재 품절)</td><td>패치 접착 불량 / 파손</td></tr></tbody></table>
+  <table class="astbl"><thead><tr><th>제품유형</th><th>대표 불량 유형</th></tr></thead><tbody><tr><td rowspan="4" style="width:260px">리무빙컬 매직 앰플&브러시</td><td>브러시 파손(빗살 휘어짐·부러짐)</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">브러시 충전·작동 불량(전원·진동·LED·앰플 분사)</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">앰플 용기 파손·누출</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">앰플 내용물 변질(변색·냄새 변화·분리)</td></tr><tr><td rowspan="2" style="width:260px">마그네슘 슬리밍 부스터</td><td>펌프·캡 작동 불량 / 용기 파손</td></tr><tr><td style="width:auto;font-weight:400;background:#fff;">내용물 변질(변색·냄새 변화·분리)</td></tr><tr><td style="width:260px">듀얼 블랙 속눈썹 영양제(현재 품절)</td><td>브러시·용기 불량 / 내용물 변질</td></tr><tr><td style="width:260px">올인원 주름 패치(현재 품절)</td><td>패치 접착 불량 / 파손</td></tr></tbody></table>
   <div class="quote-box"><b>📌 신규 불량 유형 확인 및 상품팀 문의 프로세스</b>
 
 ✔️ 동일·유사 사례가 있는 경우
@@ -87,7 +87,7 @@ ${col("pink","🔹 불량 미인정(정상 판정) 시",
 subcard(D_MARNELL["marnell_as__003"].name, D_MARNELL["marnell_as__003"].tag, D_MARNELL["marnell_as__003"].body, D_MARNELL["marnell_as__003"].desc, "marnell_as__003", "marnell")
 )}
 </div>
-  ${caution(`📝 근거/비고: 공식몰 확인 — 헤어 스트레이트닝용 수동 브러시(전동 아님). 앰플을 브러시에 발라 빗어 사용하는 구조.`)}
+  ${caution(`📝 근거/비고: 설명서 확인 — 충전식 브러시(진동 3단계·LED). 앰플을 투입구에 담아 분사하며 빗는 구조.`)}
 
   <div class="grp-h">2. 리무빙컬 매직 앰플&브러시 — 앰플 용기 파손·누출</div>
   ${macro(D_MARNELL["marnell_as__004"].name, D_MARNELL["marnell_as__004"].tag, D_MARNELL["marnell_as__004"].body, D_MARNELL["marnell_as__004"].desc, "marnell_as__004", "marnell")}
