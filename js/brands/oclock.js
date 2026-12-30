@@ -12,6 +12,7 @@ const REF_OCLOCK = `
     
   <div class="h1lvl" id="asBase">💡 AS 정책 및 기준</div>
   <div class="warn-note" style="white-space:normal">🎁 12 o'clock은 전 제품이 <b>카카오선물하기 단독 판매 상품</b>(자사몰 판매 없음)으로, 무상 AS 인정 기간이 <b style="color:#ea2261">1년</b> 적용됩니다. (시즌 한정 상품 특성상 판매 SKU가 수시로 변경될 수 있으며, 판매 종료 상품도 동일한 기준 적용)</div>
+  <div class="warn-note" style="white-space:normal">🎪 단, 오프라인 팝업 구매 건은 아래 '오프라인 팝업 구매 건' 기준으로 응대</div>
   <div class="blue-note"><div class="bn-body"><div style="display:grid;grid-template-columns:1fr 1fr;gap:0"><div style="padding-right:18px"><b>🛠️ 12 o'clock 디바이스 품질 보증 기간 1년</b><br><b>상품 수령일 기준</b>이며, 유상·무상 서비스 기간을 포함한 전체 기간입니다.</div><div style="padding-left:18px;border-left:2px dashed #C7DAF2"><b>💡 배송비 유의사항</b><br>🛠️ <b>무상 AS</b> (교환·반품) 배송비 고객 부담 <b>X</b><br>🔧 <b>유상 AS</b> (유상 교환) 기존 제품 자체 폐기 안내<br>&nbsp;&nbsp;┗ 수긍 시 편도 3,000원 / 미수긍 시 왕복 6,000원 고객 부담</div></div></div></div>
   <div class="cmp-table-wrap"><table class="cmp-table">
   <colgroup><col style="width:12%"><col style="width:20%"><col style="width:46%"><col style="width:22%"></colgroup>
@@ -53,6 +54,14 @@ const REF_OCLOCK = `
 보증기간 정책에 따라 무상/유상 AS 여부 판단</b>
 
 💡 고객이 변경된 기간별 정책에 대해 이의나 불만을 제기하는 경우 무상 AS·유상 AS의 관련 템플릿을 참고하여 응대</div>
+  <div class="h2lvl" id="popup">🎪 오프라인 팝업 구매 건</div>
+  <div class="lvl2-body"><table class="astbl"><thead><tr><th>구분</th><th>안경만두 (진행 중)</th><th>김햄찌 선풍기 (종료)</th></tr></thead><tbody><tr><td>행사</td><td>12/30~1/6, 용산 아이파크몰 3층 도파민스테이션</td><td>7/9~7/22, 신세계 강남 1층 오픈스테이지</td></tr><tr><td>판매 제품</td><td>손난로 보조배터리, 미니 키링 카메라</td><td>김햄찌 선풍기</td></tr><tr><td>구매 증빙</td><td>영수증 또는 카드 결제 내역 (상호명 (주)콘콘)</td><td>영수증 또는 카드 결제 내역. 없으면 7/22를 구매일로 봄</td></tr><tr><td>단순변심</td><td>행사 중 현장 안내, 종료 후 불가</td><td>불가 (행사 종료)</td></tr><tr><td>불량</td><td>행사 중 현장 우선. 방문이 어렵거나 종료 후면 채널톡 접수. 구매일로부터 1년 무상 A/S. 동일 제품 교환 우선, 회수·재발송비 당사 부담</td><td>구매일로부터 1년 무상 A/S. 교환 우선</td></tr><tr><td>불량 환불</td><td>교환이 기본. 고객이 먼저 환불을 요청하고, 구매 내역이 증빙되며, 구매 후 3개월 이내일 때만 계좌 환불</td><td>교환이 기본. 고객이 먼저 환불을 요청하고, 구매 내역이 증빙되며, 구매 후 3개월 이내일 때만 계좌 환불</td></tr><tr><td>증빙이 없을 때</td><td>행사 종료 후 콘콘 판매 내역으로 확인. 여기에도 없으면 불량 영상 확인 후 교환만 가능, 구매일은 1/6으로 봄. 상황에 따라 유연하게 응대</td><td>교환만 가능, 7/22를 구매일로 봄. 상황에 따라 유연하게 응대</td></tr><tr><td>리테일팀 공유</td><td>교환·환불 건수 모두</td><td>교환 건 (#2_ask_md)</td></tr></tbody></table><div class="quote-box"><b>📝 접수 방법</b>\n· 주문번호 칸 : POPUP_팝업명_구매일 (안경만두 건의 증빙이 어려우면 확인필요)\n· 채널톡 태그 : 오프라인팝업\n· 재출고 : 수기 주문 등록</div>
+  ${macro(D_OCLOCK["oclock_as__081"].name, D_OCLOCK["oclock_as__081"].tag, D_OCLOCK["oclock_as__081"].body, D_OCLOCK["oclock_as__081"].desc, "oclock_as__081", "oclock")}
+  <div class="grid2">${subcard(D_OCLOCK["oclock_as__082"].name, D_OCLOCK["oclock_as__082"].tag, D_OCLOCK["oclock_as__082"].body, D_OCLOCK["oclock_as__082"].desc, "oclock_as__082", "oclock")}${subcard(D_OCLOCK["oclock_as__083"].name, D_OCLOCK["oclock_as__083"].tag, D_OCLOCK["oclock_as__083"].body, D_OCLOCK["oclock_as__083"].desc, "oclock_as__083", "oclock")}</div>
+  ${macro(D_OCLOCK["oclock_as__084"].name, D_OCLOCK["oclock_as__084"].tag, D_OCLOCK["oclock_as__084"].body, D_OCLOCK["oclock_as__084"].desc, "oclock_as__084", "oclock")}
+  <div class="grid2">${subcard(D_OCLOCK["oclock_as__085"].name, D_OCLOCK["oclock_as__085"].tag, D_OCLOCK["oclock_as__085"].body, D_OCLOCK["oclock_as__085"].desc, "oclock_as__085", "oclock")}${subcard(D_OCLOCK["oclock_as__086"].name, D_OCLOCK["oclock_as__086"].tag, D_OCLOCK["oclock_as__086"].body, D_OCLOCK["oclock_as__086"].desc, "oclock_as__086", "oclock")}</div>
+  <div class="grid2">${subcard(D_OCLOCK["oclock_as__087"].name, D_OCLOCK["oclock_as__087"].tag, D_OCLOCK["oclock_as__087"].body, D_OCLOCK["oclock_as__087"].desc, "oclock_as__087", "oclock")}${subcard(D_OCLOCK["oclock_as__088"].name, D_OCLOCK["oclock_as__088"].tag, D_OCLOCK["oclock_as__088"].body, D_OCLOCK["oclock_as__088"].desc, "oclock_as__088", "oclock")}</div>
+  ${macro(D_OCLOCK["oclock_as__089"].name, D_OCLOCK["oclock_as__089"].tag, D_OCLOCK["oclock_as__089"].body, D_OCLOCK["oclock_as__089"].desc, "oclock_as__089", "oclock")}</div>
   <div class="h1lvl" id="step1"><span class="num">2</span>불량 유형 확인</div>
   <div class="quote-box"><b>💡 AS·불량은 사과·양해 멘트 선행 필수</b>. 고객 상황에 맞는 공감 멘트 추가하여 케어 진행</div>
   <div class="grid2">${subcard(D_OCLOCK["oclock_as__001"].name, D_OCLOCK["oclock_as__001"].tag, D_OCLOCK["oclock_as__001"].body, D_OCLOCK["oclock_as__001"].desc, "oclock_as__001", "oclock")}${subcard(D_OCLOCK["oclock_as__002"].name, D_OCLOCK["oclock_as__002"].tag, D_OCLOCK["oclock_as__002"].body, D_OCLOCK["oclock_as__002"].desc, "oclock_as__002", "oclock")}</div>

@@ -60,6 +60,7 @@ const REF_ALIGN = `
 보증기간 정책에 따라 무상/유상 AS 여부 판단</b>
 
 💡 고객이 변경된 기간별 정책에 대해 이의나 불만을 제기하는 경우 무상 AS·유상 AS의 관련 템플릿을 참고하여 응대</div>
+  ${macro(D_ALIGNLAB["align_as__099"].name, D_ALIGNLAB["align_as__099"].tag, D_ALIGNLAB["align_as__099"].body, D_ALIGNLAB["align_as__099"].desc, "align_as__099", "alignlab")}
   <div class="h1lvl" id="step1"><span class="num">2</span>불량 유형 확인</div>
   <div class="quote-box"><b>💡 AS·불량은 사과·양해 멘트 선행 필수</b>. 고객 상황에 맞는 공감 멘트 추가하여 케어 진행</div>
   <div class="grid2">${subcard(D_ALIGNLAB["align_as__001"].name, D_ALIGNLAB["align_as__001"].tag, D_ALIGNLAB["align_as__001"].body, D_ALIGNLAB["align_as__001"].desc, "align_as__001", "alignlab")}${subcard(D_ALIGNLAB["align_as__002"].name, D_ALIGNLAB["align_as__002"].tag, D_ALIGNLAB["align_as__002"].body, D_ALIGNLAB["align_as__002"].desc, "align_as__002", "alignlab")}</div>
