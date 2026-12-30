@@ -327,6 +327,7 @@ BRAND_TREE["12 o'clock"]["불량 AS 교환/반품"]={
     {label:"🧭 상담 플로우", anchor:"secFlow"},
     {group:true, label:"💡 AS 정책 및 기준", anchor:"asBase"},
     {group:true, label:"1. 보증기간 확인", anchor:"guar"},
+    {label:"🎪 오프라인 팝업 구매 건", anchor:"popup"},
     {group:true, label:"2. 불량 유형 확인", anchor:"step1"},
     {label:"A. 사용법 안내 필요", anchor:"groupA"},
     {sub:true, label:"① 충전/전원/작동", anchor:"t1"},
