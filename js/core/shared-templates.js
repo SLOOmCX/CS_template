@@ -163,7 +163,7 @@ const COMMON_ALL = `
 · 취소 가능 : 송장 상태가 '마감됨'을 제외한 전체
 · 취소 불가 : 송장 상태가 '마감됨'</div>
   <div class="grid2">${col("blue","취소 가능",
-subcard(D_SHARED["cmn_all__035"].name, D_SHARED["cmn_all__035"].tag, D_SHARED["cmn_all__035"].body, D_SHARED["cmn_all__035"].desc, "cmn_all__035", "shared") + subcard(D_SHARED["cmn_all__036"].name, D_SHARED["cmn_all__036"].tag, D_SHARED["cmn_all__036"].body, D_SHARED["cmn_all__036"].desc, "cmn_all__036", "shared") + subcard(D_SHARED["cmn_all__037"].name, D_SHARED["cmn_all__037"].tag, D_SHARED["cmn_all__037"].body, D_SHARED["cmn_all__037"].desc, "cmn_all__037", "shared")
+subcard(D_SHARED["cmn_all__035"].name, D_SHARED["cmn_all__035"].tag, D_SHARED["cmn_all__035"].body, D_SHARED["cmn_all__035"].desc, "cmn_all__035", "shared") + subcard(D_SHARED["cmn_all__067"].name, D_SHARED["cmn_all__067"].tag, D_SHARED["cmn_all__067"].body, D_SHARED["cmn_all__067"].desc, "cmn_all__067", "shared") + subcard(D_SHARED["cmn_all__036"].name, D_SHARED["cmn_all__036"].tag, D_SHARED["cmn_all__036"].body, D_SHARED["cmn_all__036"].desc, "cmn_all__036", "shared") + subcard(D_SHARED["cmn_all__037"].name, D_SHARED["cmn_all__037"].tag, D_SHARED["cmn_all__037"].body, D_SHARED["cmn_all__037"].desc, "cmn_all__037", "shared")
 )}${col("pink","취소 불가",
 subcard(D_SHARED["cmn_all__038"].name, D_SHARED["cmn_all__038"].tag, D_SHARED["cmn_all__038"].body, D_SHARED["cmn_all__038"].desc, "cmn_all__038", "shared")
 )}</div>
