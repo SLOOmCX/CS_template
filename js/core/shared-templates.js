@@ -150,8 +150,6 @@ const COMMON_ALL = `
   <div class="grp-h" id="c_ship_1">1. 배송 일정 문의</div>
   ${caution(`오후 2시 이전 결제 건 당일 출고 기준 · 결제일자+시간 확인 필수 · 금요일 2시 이후/주말·공휴일 결제는 공휴일 출고 미진행`)}
   <div class="grid2">${macro(D_SHARED["cmn_all__025"].name, D_SHARED["cmn_all__025"].tag, D_SHARED["cmn_all__025"].body, D_SHARED["cmn_all__025"].desc, "cmn_all__025", "shared")}${macro(D_SHARED["cmn_all__026"].name, D_SHARED["cmn_all__026"].tag, D_SHARED["cmn_all__026"].body, D_SHARED["cmn_all__026"].desc, "cmn_all__026", "shared")}</div>
-  <div class="grid2">${macro(D_SHARED["cmn_all__027"].name, D_SHARED["cmn_all__027"].tag, D_SHARED["cmn_all__027"].body, D_SHARED["cmn_all__027"].desc, "cmn_all__027", "shared")}${macro(D_SHARED["cmn_all__028"].name, D_SHARED["cmn_all__028"].tag, D_SHARED["cmn_all__028"].body, D_SHARED["cmn_all__028"].desc, "cmn_all__028", "shared")}</div>
-  <div class="grid2">${macro(D_SHARED["cmn_all__029"].name, D_SHARED["cmn_all__029"].tag, D_SHARED["cmn_all__029"].body, D_SHARED["cmn_all__029"].desc, "cmn_all__029", "shared")}${macro(D_SHARED["cmn_all__030"].name, D_SHARED["cmn_all__030"].tag, D_SHARED["cmn_all__030"].body, D_SHARED["cmn_all__030"].desc, "cmn_all__030", "shared")}</div>
   ${macro(D_SHARED["cmn_all__031"].name, D_SHARED["cmn_all__031"].tag, D_SHARED["cmn_all__031"].body, D_SHARED["cmn_all__031"].desc, "cmn_all__031", "shared")}
   <div class="grp-h" id="c_ship_2">2. 미배송 / 오배송 문의</div>
   ${guide(`자사몰·물류센터(<a href="https://seller.poomgo.com/login?redirect=%2F" target="_blank">품고</a> 또는 정석) 주문내역에서 송장번호 확인 → 해당 택배사(로젠택배) 송장 조회로 배송 상태·흐름 확인<br><br>💡 배송 흐름 정상 여부에 따라 분기 : <b>사과 표현</b> 템플릿 공통 사용 후, <b>정상 흐름</b>이면 '배송완료 상태 안내', <b>비정상 흐름</b>이면 '물류사 확인 안내' 템플릿 사용`)}
@@ -213,8 +211,7 @@ subcard(D_SHARED["cmn_all__043"].name, D_SHARED["cmn_all__043"].tag, D_SHARED["c
   ${guide(`12 o'clock · 마넬 : 배송비 기준 미확인 → 확인 후 반영 예정`)}
   <div class="grid2">${macro(D_SHARED["cmn_all__059"].name, D_SHARED["cmn_all__059"].tag, D_SHARED["cmn_all__059"].body, D_SHARED["cmn_all__059"].desc, "cmn_all__059", "shared")}${macro(D_SHARED["cmn_all__060"].name, D_SHARED["cmn_all__060"].tag, D_SHARED["cmn_all__060"].body, D_SHARED["cmn_all__060"].desc, "cmn_all__060", "shared")}</div>
   <div class="grp-h">출고 예정 안내 (입금 확인 후)</div>
-  <div class="grid2">${macro(D_SHARED["cmn_all__061"].name, D_SHARED["cmn_all__061"].tag, D_SHARED["cmn_all__061"].body, D_SHARED["cmn_all__061"].desc, "cmn_all__061", "shared")}${macro(D_SHARED["cmn_all__062"].name, D_SHARED["cmn_all__062"].tag, D_SHARED["cmn_all__062"].body, D_SHARED["cmn_all__062"].desc, "cmn_all__062", "shared")}</div>
-  ${macro(D_SHARED["cmn_all__063"].name, D_SHARED["cmn_all__063"].tag, D_SHARED["cmn_all__063"].body, D_SHARED["cmn_all__063"].desc, "cmn_all__063", "shared")}
+  ${guide(`<a class="jump-link" href="#c_ship_1" onclick="return jumpTo('c_ship_1')">입금 확인 후 출고 안내는 '1. 배송 일정 문의'의 공통_배송일정 매크로 사용</a>`)}
   ${guide(`상담 종료 후 <a href="https://docs.google.com/spreadsheets/d/1Bj5stx8hXMoPL8L91EYu6e5TA7pqEAjges4Cejs1wjo/edit?gid=388846546#gid=388846546" target="_blank">[SCM파트 X CX팀] 수기 주문 출고 리스트</a> 시트에 사업자(올릿/리테일/더마) 구분하여 작성, 출고 요청`)}
 `;
 
