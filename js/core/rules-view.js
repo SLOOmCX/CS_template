@@ -74,7 +74,7 @@ const RULES_SECTIONS = [
 <div class="grp-h">6. 기간 표기</div>
 <ul><li><b>기준을 앞에 붙임</b>: <code>수령1년이내</code> · <code>수령1년경과</code> · <code>수령6개월경과</code> · <code>수령7일경과</code> · <code>교환2개월이내</code></li>
 <li>기간에 따라 금액이나 안내가 다를 때만 씀</li>
-<li><b>제품별 유상 안내</b>: 슬룸 <code>유상_{제품명}_수령1년이내</code> / <code>유상_{제품명}_수령1년경과</code>, 얼라인랩·빌바·셀올로지 <code>유상_{제품명}_수령6개월경과</code>, 12 o'clock <code>유상_{제품명}_수령1년경과</code></li></ul>`},
+<li><b>제품별 유상 안내</b>: 슬룸 <code>유상_제품명_수령1년이내</code> / <code>유상_제품명_수령1년경과</code>, 얼라인랩·빌바·셀올로지 <code>유상_제품명_수령6개월경과</code>, 12 o'clock <code>유상_제품명_수령1년경과</code></li></ul>`},
 
 { key:"examples", label:"출고 매크로 예시", title:"🚚 적용 예시: 출고 안내 매크로", html:`
 <p>시점 표기 규칙이 가장 많이 쓰이는 출고 안내 매크로의 현재 이름임 (2026-10-29 정비 기준).</p>
