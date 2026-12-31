@@ -29,7 +29,7 @@ const DRMANS_SIDE = `
   ${subcard(D_DRMANS["drmans_side__007"].name, D_DRMANS["drmans_side__007"].tag, D_DRMANS["drmans_side__007"].body, D_DRMANS["drmans_side__007"].desc, "drmans_side__007", "drmans")}
   ${secTitle("4","결제수단별 환불 안내",null,"sec_refund")}
   <div class="grid2">
-${col("blue","환불 안내 (카드·삼성페이·NPay)",
+${col("blue","환불 안내 (신용카드·삼성페이·NPay)",
 `<div class="stack">`+subcard(D_DRMANS["drmans_side__008"].name, D_DRMANS["drmans_side__008"].tag, D_DRMANS["drmans_side__008"].body, D_DRMANS["drmans_side__008"].desc, "drmans_side__008", "drmans")+subcard(D_SHARED["cmn_all__065"].name, D_SHARED["cmn_all__065"].tag, D_SHARED["cmn_all__065"].body, D_SHARED["cmn_all__065"].desc, "cmn_all__065", "shared")+`</div>`
 )}
 ${col("blue","환불 안내 (계좌·무통장/가상계좌)",
@@ -247,7 +247,7 @@ const DRMANS_REFUND = `
 
   ${secTitle("4", "결제수단별 환불 안내","전체·부분 공통","sec4")}
   <div class="grid2">
-    ${col("blue","🔹 카드결제",
+    ${col("blue","🔹 신용카드결제",
       subcard(D_DRMANS["drmans_refund__012"].name, D_DRMANS["drmans_refund__012"].tag, D_DRMANS["drmans_refund__012"].body, D_DRMANS["drmans_refund__012"].desc, "drmans_refund__012", "drmans")
     )}
     ${col("blue","🔹 계좌 환불",
@@ -437,7 +437,7 @@ const DRMANS_MERGE_TEMPLATE = `
   ${guide(`▶ 상품 수거·검수 후 이상 없을 시 <a href="https://docs.google.com/spreadsheets/d/1Bj5stx8hXMoPL8L91EYu6e5TA7pqEAjges4Cejs1wjo/edit?gid=388846546#gid=388846546" target="_blank">SCM-CX/CS팀 수기 시트</a>에 재출고 요청`)}
   ${secTitle("💰","반품 시","결제수단별 환불 안내","refundFlow")}
   <div class="grid2">
-    ${col("blue","🔹 카드결제",
+    ${col("blue","🔹 신용카드결제",
       subcard(D_DRMANS["drmans_refund__012"].name, D_DRMANS["drmans_refund__012"].tag, D_DRMANS["drmans_refund__012"].body, D_DRMANS["drmans_refund__012"].desc, "drmans_refund__012", "drmans")
     )}
     ${col("blue","🔹 계좌 환불",
