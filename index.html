@@ -284,6 +284,8 @@
   /* 카드 그리드 */
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-grid);margin-bottom:var(--space-content);}
   .stack{display:flex;flex-direction:column;gap:var(--space-content);margin-bottom:var(--space-content);}
+  .stack>.grp-h{margin:10px 0 0;}
+  .stack>.grp-h:first-child{margin-top:0;}
   /* .subcard/.col-card 기본 하단 마진(단독 사용 시 다음 요소와 붙는 버그 방지) — grid2/stack/col-body/flowgroup 안에서는 gap이 간격을 담당하므로 중복 방지를 위해 0으로 상쇄 */
   .grid2>.subcard,.grid2>.col-card,.stack>.subcard,.stack>.col-card,.col-body>.subcard,.flowgroup>.subcard{margin-bottom:0;}
   @media(max-width:820px){.grid2{grid-template-columns:1fr;}}
