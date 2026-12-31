@@ -58,6 +58,7 @@ const RULES_SECTIONS = [
 <tr><td>IB_ / OB_</td><td>전화 인바운드·아웃바운드 전용</td><td>IB_첫인사, OB_부재문자</td></tr>
 </tbody></table>
 <p>공통 화면에서만 쓰는 분류도 있음: <code>게시판_</code>(게시판 응대), <code>외부몰_</code>(외부몰 문의), <code>제품문의_</code>(제품 문의).</p>
+<p>전압·어댑터 안내는 검색어 '정격어댑터'를 넣음. 예: <code>불량_5V1A정격어댑터_사용확인</code> / <code>불량_5V2A정격어댑터_사용안내</code> / <code>불량_5V2A정격어댑터_사진재요청</code></p>
 <div class="grp-h">3. 하지 않는 것</div>
 <ul><li><b>브랜드명·브랜드 약어 금지</b>: 매크로는 이미 브랜드 채널 안에 있음. <span class="rl-x">cocodaum_포장회수</span>, <span class="rl-x">CELAS_1</span> → <code>불량_포장회수</code>, <code>불량_사과양해</code></li>
 <li><b>의미 없는 코드 금지</b>: A/B/C, 1/2/3a, 2a/2b, ①②, 1차/2차 같은 구분자. <span class="rl-x">재출고A</span> → <code>재출고_금일</code>, <span class="rl-x">100환불_2a_포장회수</span> → <code>100프로_2개_체험만_포장회수</code></li>
