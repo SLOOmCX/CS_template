@@ -89,7 +89,21 @@ subcard(D_MARNELL["marnell_as__003"].name, D_MARNELL["marnell_as__003"].tag, D_M
 </div>
   ${caution(`📝 근거/비고: 설명서 확인 — 충전식 브러시(진동 3단계·LED). 앰플을 투입구에 담아 분사하며 빗는 구조.`)}
 
-  <div class="grp-h">2. 리무빙컬 매직 앰플&브러시 — 앰플 용기 파손·누출</div>
+  <div class="grp-h">2. 리무빙컬 매직 앰플&브러시 — 브러시 충전·작동 불량(전원·진동·LED·앰플 분사)</div>
+  ${macro(D_MARNELL["marnell_as__029"].name, D_MARNELL["marnell_as__029"].tag, D_MARNELL["marnell_as__029"].body, D_MARNELL["marnell_as__029"].desc, "marnell_as__029", "marnell")}
+  ${macro(D_MARNELL["marnell_as__030"].name, D_MARNELL["marnell_as__030"].tag, D_MARNELL["marnell_as__030"].body, D_MARNELL["marnell_as__030"].desc, "marnell_as__030", "marnell")}
+  <div class="grid2">
+${col("blue","🔹 불량 인정 시",
+subcard(D_MARNELL["marnell_as__031"].name, D_MARNELL["marnell_as__031"].tag, D_MARNELL["marnell_as__031"].body, D_MARNELL["marnell_as__031"].desc, "marnell_as__031", "marnell")
+)}
+${col("pink","🔹 불량 미인정(정상 판정) 시",
+subcard(D_MARNELL["marnell_as__032"].name, D_MARNELL["marnell_as__032"].tag, D_MARNELL["marnell_as__032"].body, D_MARNELL["marnell_as__032"].desc, "marnell_as__032", "marnell")
+)}
+</div>
+  <div class="grp-h grp-sub">상담사용 판단 기준</div>
+  <table class="astbl"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>불량 인정</td><td>5V 1A로 완충했는데 충전·전원·진동·LED 중 하나라도 작동하지 않음 / 완충과 내부 세척 후에도 앰플이 분사되지 않음</td></tr><tr><td>먼저 사용법 안내</td><td>고속 충전기 사용, 충전 부족, 앰플을 넣은 채 오래 보관해 노즐이 막힌 경우</td></tr><tr><td>불량 아님</td><td>새 제품 브러시에 물기가 남아 있음(출고 전 분사 검사 때 남은 수분)</td></tr><tr><td>CX팀 확인</td><td>매직 앰플이 아닌 다른 헤어 제품을 넣어 사용한 경우</td></tr></tbody></table>
+
+  <div class="grp-h">3. 리무빙컬 매직 앰플&브러시 — 앰플 용기 파손·누출</div>
   ${macro(D_MARNELL["marnell_as__004"].name, D_MARNELL["marnell_as__004"].tag, D_MARNELL["marnell_as__004"].body, D_MARNELL["marnell_as__004"].desc, "marnell_as__004", "marnell")}
   <div class="grid2">
 ${col("blue","🔹 불량 인정 시",
@@ -101,7 +115,7 @@ subcard(D_MARNELL["marnell_as__006"].name, D_MARNELL["marnell_as__006"].tag, D_M
 </div>
   ${caution(`📝 근거/비고: 앰플과 브러시가 세트 구성이라 앰플만 불량이어도 세트 전체 회수.`)}
 
-  <div class="grp-h">3. 리무빙컬 매직 앰플&브러시 — 앰플 내용물 변질(변색·냄새 변화·분리)</div>
+  <div class="grp-h">4. 리무빙컬 매직 앰플&브러시 — 앰플 내용물 변질(변색·냄새 변화·분리)</div>
   ${macro(D_MARNELL["marnell_as__007"].name, D_MARNELL["marnell_as__007"].tag, D_MARNELL["marnell_as__007"].body, D_MARNELL["marnell_as__007"].desc, "marnell_as__007", "marnell")}
   <div class="grid2">
 ${col("blue","🔹 불량 인정 시",
@@ -114,7 +128,7 @@ subcard(D_MARNELL["marnell_as__009"].name, D_MARNELL["marnell_as__009"].tag, D_M
   ${caution(`🕐 [7일 룰 예외] 변질·굳음·결로는 개봉 전에는 확인이 불가능한 유형이므로, 수령일로부터 7일이 경과했더라도 <b>미개봉 상태로 보관</b>했고 <b>보관주의사항을 준수</b>한 경우라면 접수 후 확인하여 처리함(7일 경과를 이유로 즉시 처리 불가 안내하지 않음).`)}
   ${caution(`📝 근거/비고: [v5 보완] 파손/누출과 별개로 '내용물 변질' 유형이 빠져 있었음 — 추가함.`)}
 
-  <div class="grp-h">4. 마그네슘 슬리밍 부스터 — 펌프·캡 작동 불량 / 용기 파손</div>
+  <div class="grp-h">5. 마그네슘 슬리밍 부스터 — 펌프·캡 작동 불량 / 용기 파손</div>
   ${macro(D_MARNELL["marnell_as__010"].name, D_MARNELL["marnell_as__010"].tag, D_MARNELL["marnell_as__010"].body, D_MARNELL["marnell_as__010"].desc, "marnell_as__010", "marnell")}
   <div class="grid2">
 ${col("blue","🔹 불량 인정 시",
@@ -126,7 +140,7 @@ subcard(D_MARNELL["marnell_as__012"].name, D_MARNELL["marnell_as__012"].tag, D_M
 </div>
   ${caution(`📝 근거/비고: 박스형 부스터 제품, 실제 용기 구조(펌프/드로퍼 등) 실물 확인 후 유형 보완 필요.`)}
 
-  <div class="grp-h">5. 마그네슘 슬리밍 부스터 — 내용물 변질(변색·냄새 변화·분리)</div>
+  <div class="grp-h">6. 마그네슘 슬리밍 부스터 — 내용물 변질(변색·냄새 변화·분리)</div>
   ${macro(D_MARNELL["marnell_as__013"].name, D_MARNELL["marnell_as__013"].tag, D_MARNELL["marnell_as__013"].body, D_MARNELL["marnell_as__013"].desc, "marnell_as__013", "marnell")}
   <div class="grid2">
 ${col("blue","🔹 불량 인정 시",
@@ -139,7 +153,7 @@ subcard(D_MARNELL["marnell_as__015"].name, D_MARNELL["marnell_as__015"].tag, D_M
   ${caution(`🕐 [7일 룰 예외] 변질·굳음·결로는 개봉 전에는 확인이 불가능한 유형이므로, 수령일로부터 7일이 경과했더라도 <b>미개봉 상태로 보관</b>했고 <b>보관주의사항을 준수</b>한 경우라면 접수 후 확인하여 처리함(7일 경과를 이유로 즉시 처리 불가 안내하지 않음).`)}
   ${caution(`📝 근거/비고: [v5 보완] '변질' 유형 누락분 추가.`)}
 
-  <div class="grp-h">6. 듀얼 블랙 속눈썹 영양제(현재 품절) — 브러시·용기 불량 / 내용물 변질</div>
+  <div class="grp-h">7. 듀얼 블랙 속눈썹 영양제(현재 품절) — 브러시·용기 불량 / 내용물 변질</div>
   ${macro(D_MARNELL["marnell_as__016"].name, D_MARNELL["marnell_as__016"].tag, D_MARNELL["marnell_as__016"].body, D_MARNELL["marnell_as__016"].desc, "marnell_as__016", "marnell")}
   <div class="grid2">
 ${col("blue","🔹 불량 인정 시",
@@ -152,7 +166,7 @@ subcard(D_MARNELL["marnell_as__018"].name, D_MARNELL["marnell_as__018"].tag, D_M
   ${caution(`🕐 [7일 룰 예외] 변질·굳음·결로는 개봉 전에는 확인이 불가능한 유형이므로, 수령일로부터 7일이 경과했더라도 <b>미개봉 상태로 보관</b>했고 <b>보관주의사항을 준수</b>한 경우라면 접수 후 확인하여 처리함(7일 경과를 이유로 즉시 처리 불가 안내하지 않음).`)}
   ${caution(`📝 근거/비고: 공식몰 기준 현재 품절 상태 — 재입고 시 유효한 유형으로 남겨둠. 재입고 안내 시점에 재확인 필요.`)}
 
-  <div class="grp-h">7. 올인원 주름 패치(현재 품절) — 패치 접착 불량 / 파손</div>
+  <div class="grp-h">8. 올인원 주름 패치(현재 품절) — 패치 접착 불량 / 파손</div>
   ${macro(D_MARNELL["marnell_as__019"].name, D_MARNELL["marnell_as__019"].tag, D_MARNELL["marnell_as__019"].body, D_MARNELL["marnell_as__019"].desc, "marnell_as__019", "marnell")}
   <div class="grid2">
 ${col("blue","🔹 불량 인정 시",
