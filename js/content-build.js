@@ -338,7 +338,7 @@ BRAND_TREE["12 o'clock"]["불량 AS 교환/반품"]={
     {label:"A. 사용법 안내 필요", anchor:"groupA"},
     {sub:true, label:"① 충전/전원/작동", anchor:"t1"},
     {label:"B. 사용법 안내 불필요", anchor:"groupB"},
-    {sub:true, label:"② 소음·온열 강도 & 쿠팡/네이버 자동수거", anchor:"t3"},
+    {sub:true, label:"② 소음·온열 강도", anchor:"t3"},
     {sub:true, label:"③ 구성품 누락", anchor:"t5"},
     {sub:true, label:"④ 이염/오염/초도파손/스크래치", anchor:"t6"},
     {label:"🔁 재불량", anchor:"t4"},
